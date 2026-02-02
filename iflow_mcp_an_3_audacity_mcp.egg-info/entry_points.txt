@@ -1,0 +1,2 @@
+[console_scripts]
+audacity_mcp_server = audacity_mcp_server:main

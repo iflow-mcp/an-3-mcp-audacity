@@ -133,7 +133,7 @@ async def server_lifespan(server: FastMCP) -> AsyncIterator[Dict[str, Any]]:
 # Create the MCP server.
 mcp = FastMCP(
     "AudacityMCPExtended",
-    description="Extended MCP server to control Audacity via mod-script-pipe with comprehensive commands",
+    instructions="Extended MCP server to control Audacity via mod-script-pipe with comprehensive commands",
     lifespan=server_lifespan
 )
 
